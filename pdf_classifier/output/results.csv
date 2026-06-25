@@ -1,0 +1,7 @@
+filename,category,confidence,error
+financial_report_q4_2023.pdf,Financial Report,0.857,
+invoice_2024_001.pdf,Invoice,0.9,
+legal_contract_services.pdf,Legal Document,0.9,
+patient_report_john_doe.pdf,Medical Report,1.0,
+research_paper_ai.pdf,Research Paper,0.909,
+resume_jane_smith.pdf,Resume / CV,1.0,
